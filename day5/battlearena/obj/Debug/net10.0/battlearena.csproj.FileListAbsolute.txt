@@ -1,0 +1,16 @@
+C:\Users\STUDENT\source\repos\battlearena\battlearena\bin\Debug\net10.0\battlearena.exe
+C:\Users\STUDENT\source\repos\battlearena\battlearena\bin\Debug\net10.0\battlearena.deps.json
+C:\Users\STUDENT\source\repos\battlearena\battlearena\bin\Debug\net10.0\battlearena.runtimeconfig.json
+C:\Users\STUDENT\source\repos\battlearena\battlearena\bin\Debug\net10.0\battlearena.runtimeconfig.dev.json
+C:\Users\STUDENT\source\repos\battlearena\battlearena\bin\Debug\net10.0\battlearena.dll
+C:\Users\STUDENT\source\repos\battlearena\battlearena\bin\Debug\net10.0\battlearena.pdb
+C:\Users\STUDENT\source\repos\battlearena\battlearena\obj\Debug\net10.0\battlearena.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\STUDENT\source\repos\battlearena\battlearena\obj\Debug\net10.0\battlearena.AssemblyInfoInputs.cache
+C:\Users\STUDENT\source\repos\battlearena\battlearena\obj\Debug\net10.0\battlearena.AssemblyInfo.cs
+C:\Users\STUDENT\source\repos\battlearena\battlearena\obj\Debug\net10.0\battlearena.csproj.CoreCompileInputs.cache
+C:\Users\STUDENT\source\repos\battlearena\battlearena\obj\Debug\net10.0\battlearena.dll
+C:\Users\STUDENT\source\repos\battlearena\battlearena\obj\Debug\net10.0\refint\battlearena.dll
+C:\Users\STUDENT\source\repos\battlearena\battlearena\obj\Debug\net10.0\battlearena.pdb
+C:\Users\STUDENT\source\repos\battlearena\battlearena\obj\Debug\net10.0\battlearena.genruntimeconfig.cache
+C:\Users\STUDENT\source\repos\battlearena\battlearena\obj\Debug\net10.0\ref\battlearena.dll
+C:\Users\STUDENT\source\repos\battlearena\battlearena\obj\Debug\net10.0\battlear.0131E6CC.Up2Date

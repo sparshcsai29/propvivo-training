@@ -1,0 +1,1 @@
+﻿interface iflyable { void fly(); }
