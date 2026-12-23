@@ -1,0 +1,16 @@
+C:\Users\STUDENT\source\repos\day6project\day6project\obj\Debug\net10.0\day6project.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\STUDENT\source\repos\day6project\day6project\obj\Debug\net10.0\day6project.AssemblyInfoInputs.cache
+C:\Users\STUDENT\source\repos\day6project\day6project\obj\Debug\net10.0\day6project.AssemblyInfo.cs
+C:\Users\STUDENT\source\repos\day6project\day6project\obj\Debug\net10.0\day6project.csproj.CoreCompileInputs.cache
+C:\Users\STUDENT\source\repos\day6project\day6project\bin\Debug\net10.0\day6project.exe
+C:\Users\STUDENT\source\repos\day6project\day6project\bin\Debug\net10.0\day6project.deps.json
+C:\Users\STUDENT\source\repos\day6project\day6project\bin\Debug\net10.0\day6project.runtimeconfig.json
+C:\Users\STUDENT\source\repos\day6project\day6project\bin\Debug\net10.0\day6project.runtimeconfig.dev.json
+C:\Users\STUDENT\source\repos\day6project\day6project\bin\Debug\net10.0\day6project.dll
+C:\Users\STUDENT\source\repos\day6project\day6project\bin\Debug\net10.0\day6project.pdb
+C:\Users\STUDENT\source\repos\day6project\day6project\obj\Debug\net10.0\day6project.dll
+C:\Users\STUDENT\source\repos\day6project\day6project\obj\Debug\net10.0\refint\day6project.dll
+C:\Users\STUDENT\source\repos\day6project\day6project\obj\Debug\net10.0\day6project.pdb
+C:\Users\STUDENT\source\repos\day6project\day6project\obj\Debug\net10.0\day6project.genruntimeconfig.cache
+C:\Users\STUDENT\source\repos\day6project\day6project\obj\Debug\net10.0\ref\day6project.dll
+C:\Users\STUDENT\source\repos\day6project\day6project\obj\Debug\net10.0\day6proj.3C7DE0FA.Up2Date
